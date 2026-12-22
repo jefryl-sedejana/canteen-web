@@ -79,8 +79,7 @@ INSERT INTO `food_items` (`id`, `name`, `category`, `price`, `image_path`, `avai
 (35, 'Chocolate Drink', 'Drinks and Beverages', 20.00, 'chocolate_drink.png', 1, 50),
 (36, 'Melon Juice', 'Drinks and Beverages', 15.00, 'melon_juice.png', 1, 50),
 (37, 'Orange Juice', 'Drinks and Beverages', 15.00, 'orange_juice.png', 1, 50),
-(38, 'Milk', 'Drinks and Beverages', 20.00, 'milk.png', 1, 50),
-(48, 'Fried Rice with Egg', 'Rice Meals', 30.00, 'fried_rice_with_egg.png', 1, 50);
+(38, 'Milk', 'Drinks and Beverages', 20.00, 'milk.png', 1, 50);
 
 -- --------------------------------------------------------
 
