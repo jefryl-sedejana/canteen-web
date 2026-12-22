@@ -36,7 +36,7 @@ h2{color:#1a1851;border-bottom:3px solid #fcb315;padding-bottom:6px;margin-top:3
 <body>
 <header>
   <h1>USTP Campus Bites</h1>
-  <p>USTP Jasaan School Canteen - Menu</p>
+    <p><a href="menu.php" style="color:#fff">Menu</a> &nbsp; <a href="order.php" style="color:#fff">Take Order</a> &nbsp; <a href="sales.php" style="color:#fff">Sales History</a></p>
 </header>
 <main>
 <?php foreach ($menu as $cat => $items): ?>
